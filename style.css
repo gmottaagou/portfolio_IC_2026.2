@@ -133,6 +133,11 @@ header {
     color: firebrick;
     font-weight: 700;
 }
+.highlighted2 {
+    color: firebrick;
+    font-weight: 700;
+    font-size: 50px;
+}
 
 .relogio-corpo {
     position: absolute;
@@ -154,5 +159,49 @@ header {
     height: 60px;
     gap: 10px;
 }
-    font-weight: 700;
+
+.foto-circle {
+  width: 400.67px;
+  height: 400.67px;
+  border-radius: 50.67%;
+  object-fit: cover;
+  object-position: 35.67% 40.67%; 
+  margin: 10.67676767px;
+  float: left;
 }
+
+.cesarescola {
+    color: rgb(206, 55, 0);
+    font-weight: 607;
+}
+
+.python {
+    color: #3776AB;
+    font-family: monospace;
+}
+
+.htmlT {
+    color: #E34C26;
+    font-family: monospace;
+}
+
+.cssT {
+    color: #663399;
+    font-family: monospace;
+}
+
+.jsT {
+    color: #F7DF1E;
+    font-family: monospace;
+}
+
+.cT {
+    color: #00FFFF;
+    font-family: monospace;
+}
+
+.arduino {
+    color: #00878F;
+    font-family: monospace;
+}
+
