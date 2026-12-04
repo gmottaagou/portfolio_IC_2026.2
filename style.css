@@ -133,3 +133,26 @@ header {
     color: firebrick;
     font-weight: 700;
 }
+
+.relogio-corpo {
+    position: absolute;
+    top: 50%;
+    left: 80%;
+    transform: translateX(-50%) translateY(-50%);
+    color: aliceblue;
+    font-size: 25px;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+.container-retextogio {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    word-spacing: 10px;
+    width: 100%;
+    height: 60px;
+    gap: 10px;
+}
+    font-weight: 700;
+}
