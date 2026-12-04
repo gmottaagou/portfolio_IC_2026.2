@@ -37,10 +37,30 @@ body::before {
   height: 80px;
   background-color: cadetblue;
   position: sticky;
-  top: 0;
+  top: 1px;
   margin: 0;
   display: flex;
   align-items: center;
+}
+
+.top-retangulo::before {
+    content: "";
+    position: absolute;
+    top: 0%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: aliceblue;
+}
+
+.top-retangulo::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: aliceblue;
 }
 
 .container-retextangulo {
@@ -55,8 +75,12 @@ body::before {
 
 .texto-retangulo {
     font-size: 33px;
-    color: floralwhite;
+    color: aliceblue;
     text-decoration: none;
+}
+.texto-retangulo:hover {
+    color: firebrick;
+    transform: scale(1.1);
 }
 
 .title-i {
@@ -68,4 +92,44 @@ body::before {
 .subtitulo-i {
     font-size: 20px;
     color: floralwhite;
+}
+
+.container-c2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 55em
+}
+.container-txt-prj {
+    width: 50%;
+    height: 100%;
+    background-color: floralwhite;
+    padding: 10px;
+    border-width: 2px;
+    border-style: ridge;
+    border-color: cadetblue;
+}
+
+.img-semaforo {
+    width: 40%;
+    height: 40%;
+    float: left;
+    margin-right: 10px;
+}
+
+header {
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.prj-p1 {
+    font-size: 16.767px;
+    display: block;
+    margin-bottom: 1em;
+}
+
+.highlighted {
+    color: firebrick;
+    font-weight: 700;
 }
